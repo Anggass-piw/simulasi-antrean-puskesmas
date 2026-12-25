@@ -1,0 +1,34 @@
+{
+  "clinic_hours_min": 480,
+  "poli": {
+    "Umum": {
+      "rate_per_hour": 14,
+      "servers": 1,
+      "service_mean_min": 9
+    },
+    "KIA": {
+      "rate_per_hour": 8,
+      "servers": 1,
+      "service_mean_min": 12
+    },
+    "Gigi": {
+      "rate_per_hour": 5,
+      "servers": 1,
+      "service_mean_min": 18
+    }
+  },
+  "pharmacy": {
+    "servers": 1,
+    "service_mean_min": 6
+  },
+  "sweep_pharmacy_servers": [
+    1,
+    2,
+    3
+  ],
+  "sweep_poli_extra": [
+    0,
+    1
+  ],
+  "replications": 3
+}
